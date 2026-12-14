@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emberline Tactics</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background: #1a1a2e; 
+            font-family: monospace; 
+            color: #eee; 
+            overflow: hidden;
+        }
+        #board {
+            float: left;
+            width: calc(100vw - 320px);
+            height: 100vh;
+        }
+        #panel {
+            float: right;
+            width: 320px;
+            height: 100vh;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+        }
+        #unitCard {
+            background: rgba(0,0,0,0.3);
+            padding: 8px;
+            border-radius: 4px;
+            margin-bottom: 16px;
+        }
+        #unitCard h3 { margin-bottom: 4px; font-size: 14px; }
+        #unitCard .stat { font-size: 12px; margin: 2px 0; }
+        #initiative {
+            flex: 1;
+            overflow-y: auto;
+            background: rgba(0,0,0,0.3);
+            padding: 8px;
+            border-radius: 4px;
+            margin-bottom: 16px;
+        }
+        #initiative .chip {
+            display: inline-block;
+            padding: 4px 8px;
+            margin: 2px;
+            border-radius: 4px;
+            font-size: 11px;
+        }
+        #initiative .chip.current { background: #ffff00; color: #000; }
+        #forecast {
+            background: rgba(0,0,0,0.3);
+            padding: 8px;
+            border-radius: 4px;
+            margin-bottom: 16px;
+            font-size: 12px;
+        }
+        #log {
+            flex: 1;
+            overflow-y: auto;
+            background: rgba(0,0,0,0.3);
+            padding: 8px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        #buttons {
+            display: flex;
+            gap: 8px;
+            margin-top: 16px;
+        }
+        #btnWait, #btnAttack {
+            flex: 1;
+            padding: 8px;
+            border: none;
+            border-radius: 4px;
+            background: #555;
+            color: #fff;
+            cursor: pointer;
+        }
+        #btnWait:active, #btnAttack:active { background: #777; }
+        .help {
+            font-size: 11px;
+            color: #888;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="board"></canvas>
+    <div id="panel">
+        <div id="unitCard">
+            <h3>No unit selected</h3>
+            <div class="stat">HP: --</div>
+            <div class="stat">MP: --</div>
+        </div>
+        <div id="initiative"></div>
+        <div id="forecast"></div>
+        <div id="log"></div>
+        <div id="buttons">
+            <button id="btnWait">Wait</button>
+            <button id="btnAttack">Attack Mode</button>
+        </div>
+        <div class="help">Enter: Start | Esc: Deselect | Tab: Cycle | A: Attack | W: Wait | M: Mute | R: Restart</div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
