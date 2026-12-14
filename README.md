@@ -9,4 +9,6 @@ An original turn-based tactics game for desktop browsers, built for the make.fun
 
 No build step, no network: plain ES modules served by any static server (`node serve.ts`), entrypoint `main.ts`.
 
-![badge](badge/rank.svg) ![badge](badge/reward.svg) ![makefun](badge/makefun.svg)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/rejekiku9-cpu/emberline-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/rejekiku9-cpu/emberline-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
